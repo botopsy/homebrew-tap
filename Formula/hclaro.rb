@@ -8,23 +8,23 @@ class Hclaro < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/botopsy/hclaro/releases/download/v1.1.0/hclaro_1.1.0_darwin_arm64.tar.gz"
-      sha256 "6531929126ecb9adb80e58f9f6e3d9363cd0b642db8efad12fc64e8298b97411"
+      url "https://github.com/botopsy/hclaro/releases/download/v1.1.1/hclaro_1.1.1_darwin_arm64.tar.gz"
+      sha256 "1b4dd767d739b045e7cdb819c7138b4c7d9d40d30880eb2463d62fff275a5078"
     end
     on_intel do
-      url "https://github.com/botopsy/hclaro/releases/download/v1.1.0/hclaro_1.1.0_darwin_amd64.tar.gz"
-      sha256 "0645d4782b3fa18679dc90be1dc4d26ba9d24c7b1a9443351519570db91c1843"
+      url "https://github.com/botopsy/hclaro/releases/download/v1.1.1/hclaro_1.1.1_darwin_amd64.tar.gz"
+      sha256 "3a6a0bd05b15e8494e9bed83370f4789ca914b116ddb2e871f14255882ca9399"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/botopsy/hclaro/releases/download/v1.1.0/hclaro_1.1.0_linux_arm64.tar.gz"
-      sha256 "c1baf6dd6044ad840434bb7dcc354622ffd429a59263b29b6e1f69092d816bf0"
+      url "https://github.com/botopsy/hclaro/releases/download/v1.1.1/hclaro_1.1.1_linux_arm64.tar.gz"
+      sha256 "2c677ab3064bebec1da941d49b47f0ab8bbadf66bcd6aa830f20900c6346a91e"
     end
     on_intel do
-      url "https://github.com/botopsy/hclaro/releases/download/v1.1.0/hclaro_1.1.0_linux_amd64.tar.gz"
-      sha256 "d6bf5f5f314b879a0fb8418e61d712d19abd482ed6eb637bcbf0c5cd4bf7c8aa"
+      url "https://github.com/botopsy/hclaro/releases/download/v1.1.1/hclaro_1.1.1_linux_amd64.tar.gz"
+      sha256 "03cf10ba6f9a9d8794bf465c6575904f0980c61d469bb5ed74cc8656c4432750"
     end
   end
 
